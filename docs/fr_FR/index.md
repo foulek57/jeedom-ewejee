@@ -1,3 +1,6 @@
+> **Cette page décrit la version 2 du plugin, la version stable.**
+> Vous testez la version 3 en bêta (bouton « Se connecter à eWeLink » dans la configuration) ? Suivez la [documentation de la version 3](v3.md).
+
  
 
 eWeJee 
