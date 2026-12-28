@@ -4,7 +4,7 @@ Mode d'emploi : [documentation de la version 3](v3.md).
 
 ## Ce qui change
 
-- **Connexion sur la page d'eWeLink.** Votre mot de passe n'est plus demandé par le plugin. Vous pouvez utiliser l'application partagée ou la vôtre.
+- **Connexion sur la page d'eWeLink.** Votre mot de passe n'est plus demandé par le plugin. Il est fortement conseillé de créer votre propre application eWeLink, gratuite. Une application partagée est fournie pour un premier essai.
 - **Plus de Node.js.** Le programme qui dialogue avec eWeLink est réécrit en Python.
 - **Mode réseau local réécrit.** Les appareils sont trouvés tout seuls, avec retour automatique au cloud si besoin.
 - **Plus d'appareils reconnus.** 84 types connus, dont 14 avec de nouvelles commandes. Les autres valeurs simples deviennent des commandes d'information cachées.
